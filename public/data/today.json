@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T10:04:40.003Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T16:56:27.475Z",
   "picks": [
-    "khm-Q704757",
-    "vatican-Q186953",
-    "palace-beijing-Q60994250",
-    "prado-Q117075431",
-    "prado-Q2213811",
-    "british-museum-Q454667",
-    "aic-Q464782",
-    "hermitage-Q1803755",
-    "khm-Q1245512",
-    "nga-Q1267893",
-    "shanghai-museum-Q132689763",
-    "met-Q2873092",
-    "musee-rodin-Q830183",
-    "vam-Q1320874",
-    "rijksmuseum-Q735061",
-    "uffizi-Q549847"
+    "prado-Q321303",
+    "hermitage-Q3202069",
+    "vatican-Q2531790",
+    "khm-Q95562",
+    "norway-national-Q18891504",
+    "hermitage-Q13365963",
+    "npm-taipei-Q706846",
+    "tate-Q3203218",
+    "vatican-Q619135",
+    "norway-national-Q590761",
+    "tokyo-national-Q112200319",
+    "cleveland-Q1799228",
+    "tokyo-national-Q3565037",
+    "npm-taipei-Q7194972",
+    "prado-Q17277950",
+    "korea-national-Q5562626"
   ],
   "hotTerms": [
     {
-      "term": "击鼓说唱俑",
-      "reason": "中国国家博物馆馆藏 · 综合热度TOP8 · 全球参观量前列 · 约670万/年"
+      "term": "X夫人（皮埃尔·戈特罗夫人）",
+      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP17 · 全球TOP3 · 约540万/年"
     },
     {
-      "term": "拿破崙加冕",
-      "reason": "卢浮宫馆藏 · 综合热度TOP24 · 全球参观量第一 · 约890万/年"
+      "term": "四羊方尊",
+      "reason": "中国国家博物馆馆藏 · 综合热度TOP10 · 全球参观量前列 · 约670万/年"
     },
     {
-      "term": "大盂鼎",
-      "reason": "中国国家博物馆馆藏 · 综合热度TOP12 · 全球参观量前列 · 约670万/年"
+      "term": "洛神賦圖",
+      "reason": "故宫博物院馆藏 · 综合热度TOP5 · 游客量世界第一 · 约1700万/年"
     },
     {
-      "term": "千里江山图",
-      "reason": "故宫博物院馆藏 · 综合热度TOP1 · 游客量世界第一 · 约1700万/年"
+      "term": "蒙娜丽莎",
+      "reason": "卢浮宫馆藏 · 综合热度TOP21 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "額爾金大理石",
-      "reason": "大英博物馆馆藏 · 综合热度TOP19 · 全球TOP5 · 约580万/年"
+      "term": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP16 · 全球TOP3 · 约540万/年"
     }
   ],
   "hotMuseumIds": [
