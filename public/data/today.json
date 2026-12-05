@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T10:47:46.883Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T03:03:26.469Z",
   "picks": [
-    "khm-Q3689725",
+    "hermitage-Q2440879",
+    "tokyo-national-Q106770251",
+    "louvre-Q1978815",
     "khm-Q533619",
-    "vatican-Q2529969",
-    "prado-Q1150997",
-    "musee-rodin-Q978987",
-    "rijksmuseum-Q586035",
-    "aic-Q3228112",
-    "prado-Q3464088",
-    "npm-taipei-Q7194972",
-    "hermitage-Q3900153",
-    "rijksmuseum-Q98923690",
-    "npm-taipei-Q59168132",
-    "van-gogh-Q26220165",
-    "national-gallery-london-Q21948567",
-    "prado-Q117075431",
-    "uffizi-Q160730"
+    "uffizi-Q1569622",
+    "khm-Q49187469",
+    "korea-national-Q5562626",
+    "shanghai-museum-Q132689763",
+    "norway-national-Q154430",
+    "uffizi-Q549847",
+    "vatican-Q56043195",
+    "nga-Q1267893",
+    "british-museum-Q27920165",
+    "tokyo-national-Q16255298",
+    "uffizi-Q154326",
+    "rijksmuseum-Q2881603"
   ],
   "hotTerms": [
     {
-      "term": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
-      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP16 · 全球TOP3 · 约540万/年"
+      "term": "失落的朋友",
+      "reason": "大英博物馆馆藏 · 综合热度TOP20 · 全球TOP5 · 约580万/年"
     },
     {
-      "term": "大宫女",
-      "reason": "卢浮宫馆藏 · 综合热度TOP26 · 全球参观量第一 · 约890万/年"
+      "term": "額爾金大理石",
+      "reason": "大英博物馆馆藏 · 综合热度TOP19 · 全球TOP5 · 约580万/年"
     },
     {
-      "term": "苏格拉底之死",
-      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP14 · 全球TOP3 · 约540万/年"
+      "term": "拉奥孔与儿子们",
+      "reason": "梵蒂冈博物馆馆藏 · 综合热度TOP30 · 全球TOP2 · 约680万/年"
     },
     {
-      "term": "X夫人（皮埃尔·戈特罗夫人）",
-      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP17 · 全球TOP3 · 约540万/年"
+      "term": "拿破崙加冕",
+      "reason": "卢浮宫馆藏 · 综合热度TOP24 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "击鼓说唱俑",
-      "reason": "中国国家博物馆馆藏 · 综合热度TOP8 · 全球参观量前列 · 约670万/年"
+      "term": "清明上河圖",
+      "reason": "故宫博物院馆藏 · 综合热度TOP3 · 游客量世界第一 · 约1700万/年"
     }
   ],
   "hotMuseumIds": [
