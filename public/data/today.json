@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T03:03:26.469Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T02:29:26.677Z",
   "picks": [
-    "hermitage-Q2440879",
-    "tokyo-national-Q106770251",
-    "louvre-Q1978815",
-    "khm-Q533619",
-    "uffizi-Q1569622",
-    "khm-Q49187469",
-    "korea-national-Q5562626",
-    "shanghai-museum-Q132689763",
-    "norway-national-Q154430",
-    "uffizi-Q549847",
-    "vatican-Q56043195",
-    "nga-Q1267893",
-    "british-museum-Q27920165",
-    "tokyo-national-Q16255298",
-    "uffizi-Q154326",
-    "rijksmuseum-Q2881603"
+    "hermitage-Q60329141",
+    "moma-Q2697937",
+    "npm-taipei-Q11612713",
+    "british-museum-Q217796",
+    "korea-national-Q12588609",
+    "met-Q19911684",
+    "norway-national-Q106769584",
+    "vatican-Q16933120",
+    "aic-Q1189907",
+    "rijksmuseum-Q2881603",
+    "vatican-Q20539144",
+    "uffizi-Q80513",
+    "prado-Q1091086",
+    "khm-Q697332",
+    "hermitage-Q638",
+    "hubei-museum-Q836117"
   ],
   "hotTerms": [
     {
-      "term": "失落的朋友",
-      "reason": "大英博物馆馆藏 · 综合热度TOP20 · 全球TOP5 · 约580万/年"
+      "term": "蒙娜丽莎",
+      "reason": "卢浮宫馆藏 · 综合热度TOP21 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "額爾金大理石",
-      "reason": "大英博物馆馆藏 · 综合热度TOP19 · 全球TOP5 · 约580万/年"
+      "term": "四羊方尊",
+      "reason": "中国国家博物馆馆藏 · 综合热度TOP10 · 全球参观量前列 · 约670万/年"
     },
     {
-      "term": "拉奥孔与儿子们",
-      "reason": "梵蒂冈博物馆馆藏 · 综合热度TOP30 · 全球TOP2 · 约680万/年"
+      "term": "迦拿的婚礼",
+      "reason": "卢浮宫馆藏 · 综合热度TOP30 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "拿破崙加冕",
-      "reason": "卢浮宫馆藏 · 综合热度TOP24 · 全球参观量第一 · 约890万/年"
+      "term": "石鼓 (先秦)",
+      "reason": "故宫博物院馆藏 · 综合热度TOP7 · 游客量世界第一 · 约1700万/年"
     },
     {
-      "term": "清明上河圖",
-      "reason": "故宫博物院馆藏 · 综合热度TOP3 · 游客量世界第一 · 约1700万/年"
+      "term": "击鼓说唱俑",
+      "reason": "中国国家博物馆馆藏 · 综合热度TOP8 · 全球参观量前列 · 约670万/年"
     }
   ],
   "hotMuseumIds": [
