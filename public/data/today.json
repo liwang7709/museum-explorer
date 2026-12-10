@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T05:57:29.219Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T09:48:42.065Z",
   "picks": [
-    "korea-national-Q12583851",
-    "van-gogh-Q19835866",
-    "palace-beijing-Q714802",
-    "uffizi-Q160730",
-    "rijksmuseum-Q192110",
-    "norway-national-Q18891504",
-    "khm-Q2",
+    "khm-Q95562",
+    "uffizi-Q1217187",
+    "npm-taipei-Q10955092",
+    "musee-rodin-Q2418237",
+    "korea-national-Q19162359",
     "vatican-Q5148457",
-    "tokyo-national-Q53752209",
-    "korea-national-Q12619239",
-    "uffizi-Q2551625",
-    "prado-Q2528477",
-    "khm-Q1134250",
-    "nmc-Q11069601",
-    "british-museum-Q524447",
-    "khm-Q26508351"
+    "vatican-Q567861",
+    "uffizi-Q549847",
+    "korea-national-Q12586410",
+    "khm-Q16589358",
+    "hunan-museum-Q901206",
+    "tokyo-national-Q16255298",
+    "uffizi-Q164294",
+    "louvre-Q6028852",
+    "khm-Q28060486",
+    "khm-Q690583"
   ],
   "hotTerms": [
     {
-      "term": "迦拿的婚礼",
-      "reason": "卢浮宫馆藏 · 综合热度TOP29 · 全球参观量第一 · 约890万/年"
+      "term": "千里江山图",
+      "reason": "故宫博物院馆藏 · 综合热度TOP1 · 游客量世界第一 · 约1700万/年"
     },
     {
-      "term": "彩绘鹳鱼石斧图陶缸",
-      "reason": "中国国家博物馆馆藏 · 综合热度TOP13 · 全球参观量前列 · 约670万/年"
+      "term": "捨杜",
+      "reason": "卢浮宫馆藏 · 综合热度TOP28 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "清明上河圖",
-      "reason": "故宫博物院馆藏 · 综合热度TOP3 · 游客量世界第一 · 约1700万/年"
+      "term": "石鼓 (先秦)",
+      "reason": "故宫博物院馆藏 · 综合热度TOP7 · 游客量世界第一 · 约1700万/年"
     },
     {
-      "term": "洛神賦圖",
-      "reason": "故宫博物院馆藏 · 综合热度TOP5 · 游客量世界第一 · 约1700万/年"
+      "term": "人面鱼纹彩陶盆",
+      "reason": "中国国家博物馆馆藏 · 综合热度TOP11 · 全球参观量前列 · 约670万/年"
     },
     {
-      "term": "《天使报喜三联画》（梅罗德圣坛饰）",
-      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP18 · 全球TOP3 · 约540万/年"
+      "term": "后母戊鼎",
+      "reason": "中国国家博物馆馆藏 · 综合热度TOP9 · 全球参观量前列 · 约670万/年"
     }
   ],
   "hotMuseumIds": [
