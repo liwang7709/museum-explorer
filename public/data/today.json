@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T09:48:42.065Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T11:02:31.860Z",
   "picks": [
-    "khm-Q95562",
-    "uffizi-Q1217187",
-    "npm-taipei-Q10955092",
-    "musee-rodin-Q2418237",
-    "korea-national-Q19162359",
-    "vatican-Q5148457",
-    "vatican-Q567861",
-    "uffizi-Q549847",
-    "korea-national-Q12586410",
-    "khm-Q16589358",
-    "hunan-museum-Q901206",
-    "tokyo-national-Q16255298",
-    "uffizi-Q164294",
-    "louvre-Q6028852",
-    "khm-Q28060486",
-    "khm-Q690583"
+    "van-gogh-Q634122",
+    "norway-national-Q7752682",
+    "khm-Q1134250",
+    "uffizi-Q1638622",
+    "npm-taipei-Q28035921",
+    "norway-national-Q18891035",
+    "uffizi-Q948745",
+    "smithsonian-Q28796713",
+    "korea-national-Q132536866",
+    "hermitage-Q2269835",
+    "hermitage-Q5954149",
+    "aic-Q3228112",
+    "korea-national-Q16095663",
+    "national-gallery-london-Q26708368",
+    "vatican-Q619135",
+    "rijksmuseum-Q2881603"
   ],
   "hotTerms": [
+    {
+      "term": "失落的朋友",
+      "reason": "大英博物馆馆藏 · 综合热度TOP20 · 全球TOP5 · 约580万/年"
+    },
     {
       "term": "千里江山图",
       "reason": "故宫博物院馆藏 · 综合热度TOP1 · 游客量世界第一 · 约1700万/年"
     },
     {
-      "term": "捨杜",
-      "reason": "卢浮宫馆藏 · 综合热度TOP28 · 全球参观量第一 · 约890万/年"
+      "term": "五牛圖",
+      "reason": "故宫博物院馆藏 · 综合热度TOP2 · 游客量世界第一 · 约1700万/年"
     },
     {
-      "term": "石鼓 (先秦)",
-      "reason": "故宫博物院馆藏 · 综合热度TOP7 · 游客量世界第一 · 约1700万/年"
+      "term": "The Gulf Stream",
+      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP15 · 全球TOP3 · 约540万/年"
     },
     {
-      "term": "人面鱼纹彩陶盆",
-      "reason": "中国国家博物馆馆藏 · 综合热度TOP11 · 全球参观量前列 · 约670万/年"
-    },
-    {
-      "term": "后母戊鼎",
-      "reason": "中国国家博物馆馆藏 · 综合热度TOP9 · 全球参观量前列 · 约670万/年"
+      "term": "《天使报喜三联画》（梅罗德圣坛饰）",
+      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP18 · 全球TOP3 · 约540万/年"
     }
   ],
   "hotMuseumIds": [

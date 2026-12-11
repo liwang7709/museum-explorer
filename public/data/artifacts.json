@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:48:42.065Z",
-  "total": 408,
+  "generatedAt": "2026-12-11T11:02:31.860Z",
+  "total": 406,
   "note": "文物数据来源：各馆官网开放数据（MET/AIC/Cleveland/故宫数字文物库）+ 维基共享资源（附官网链接）。",
   "artifacts": [
     {
@@ -549,6 +549,31 @@
     },
     {
       "museumId": "louvre",
+      "qid": "Q216402",
+      "title": "薩莫特拉斯的勝利女神",
+      "titleEn": "Winged Victory of Samothrace",
+      "description": "statue from Samothrace, Greece in the Louvre, Paris, France",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoire%20de%20Samothrace%20-%20Musee%20du%20Louvre%20-%2020190812.jpg?width=1000",
+      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoire%20de%20Samothrace%20-%20Musee%20du%20Louvre%20-%2020190812.jpg?width=420",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%90%A8%E8%8E%AB%E8%89%B2%E9%9B%B7%E6%96%AF%E7%9A%84%E8%83%9C%E5%88%A9%E5%A5%B3%E7%A5%9E",
+      "sourceUrl": "https://collections.louvre.fr/en/recherche?q=Winged%20Victory%20of%20Samothrace",
+      "tags": [],
+      "highlightsTags": [
+        "塑像",
+        "遺物",
+        "Hellenistic sculpture",
+        "帕里安大理石",
+        "Pythokritos"
+      ],
+      "wikiExtract": "萨莫色雷斯的胜利女神，是一座奉獻性的紀念碑，最初發現於愛琴海北部的萨莫色雷斯岛上。它被視為古希臘雕塑的傑作，屬於希腊化时期艺术（公元前2世紀）的作品。它由一尊代表希腊神话女神尼刻的雕塑組成，缺少頭部和手臂，以及以船頭形狀的底座。\n",
+      "wikiLang": "zh",
+      "id": "louvre-Q216402",
+      "popularity": 1,
+      "imageSource": "commons",
+      "sourceLabel": "官网/维基共享资源"
+    },
+    {
+      "museumId": "louvre",
       "qid": "Q1231009",
       "title": "拿破崙加冕",
       "titleEn": "The Coronation of Napoleon",
@@ -707,31 +732,6 @@
       "wikiExtract": "拉奧孔與兒子們，亦稱為拉奥孔群雕，是一座著名的大理石雕像，現藏於梵蒂岡博物館。該雕像根據古羅馬作家老普林尼所称是由三位来自于罗得岛的雕刻家：艾格桑德、阿提諾多洛斯（Athenodoros）及波利多魯斯（Polydorus）所創造的，表现了特洛伊祭司拉奥孔與他的兒子Antiphantes和Thymbraeus被海蛇纏繞而死的情景。\n",
       "wikiLang": "zh",
       "id": "vatican-Q465762",
-      "popularity": 1,
-      "imageSource": "commons",
-      "sourceLabel": "官网/维基共享资源"
-    },
-    {
-      "museumId": "louvre",
-      "qid": "Q216402",
-      "title": "薩莫特拉斯的勝利女神",
-      "titleEn": "Winged Victory of Samothrace",
-      "description": "statue from Samothrace, Greece in the Louvre, Paris, France",
-      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoire%20de%20Samothrace%20-%20Musee%20du%20Louvre%20-%2020190812.jpg?width=1000",
-      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoire%20de%20Samothrace%20-%20Musee%20du%20Louvre%20-%2020190812.jpg?width=420",
-      "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%90%A8%E8%8E%AB%E8%89%B2%E9%9B%B7%E6%96%AF%E7%9A%84%E8%83%9C%E5%88%A9%E5%A5%B3%E7%A5%9E",
-      "sourceUrl": "https://collections.louvre.fr/en/recherche?q=Winged%20Victory%20of%20Samothrace",
-      "tags": [],
-      "highlightsTags": [
-        "塑像",
-        "遺物",
-        "Hellenistic sculpture",
-        "帕里安大理石",
-        "Pythokritos"
-      ],
-      "wikiExtract": "萨莫色雷斯的胜利女神，是一座奉獻性的紀念碑，最初發現於愛琴海北部的萨莫色雷斯岛上。它被視為古希臘雕塑的傑作，屬於希腊化时期艺术（公元前2世紀）的作品。它由一尊代表希腊神话女神尼刻的雕塑組成，缺少頭部和手臂，以及以船頭形狀的底座。\n",
-      "wikiLang": "zh",
-      "id": "louvre-Q216402",
       "popularity": 1,
       "imageSource": "commons",
       "sourceLabel": "官网/维基共享资源"
@@ -6989,6 +6989,25 @@
       "sourceLabel": "官网/维基共享资源"
     },
     {
+      "museumId": "norway-national",
+      "qid": "Q7772973",
+      "title": "The Voice",
+      "titleEn": "The Voice",
+      "description": "Russell Watson album",
+      "imageUrl": null,
+      "imageThumb": null,
+      "wikiUrl": "https://en.wikipedia.org/wiki/The_Voice_(Russell_Watson_album)",
+      "sourceUrl": "https://www.nasjonalmuseet.no",
+      "tags": [],
+      "highlightsTags": [
+        "音樂專輯"
+      ],
+      "id": "norway-national-Q7772973",
+      "popularity": 0.741,
+      "imageSource": "commons",
+      "sourceLabel": "官网/维基共享资源"
+    },
+    {
       "museumId": "korea-national",
       "qid": "Q16095663",
       "title": "청자 참외모양 병",
@@ -7569,24 +7588,6 @@
       "wikiExtract": "The Sick Child is the title given to a group of six paintings and a number of lithographs, drypoints and etchings completed by the Norwegian artist Edvard Munch between 1885 and 1926. Each work records the moments before the death of his older sister, Johanne Sophie (1862–1877), from tuberculosis aged 15. Munch repeatedly returned to this deeply traumatic event in his art over a period of over 40 years. In the works,",
       "wikiLang": "en",
       "id": "norway-national-Q2267579",
-      "popularity": 0.723,
-      "imageSource": "commons",
-      "sourceLabel": "官网/维基共享资源"
-    },
-    {
-      "museumId": "norway-national",
-      "qid": "Q309",
-      "title": "歷史",
-      "titleEn": "history",
-      "description": "過去發生的事件",
-      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikolaos%20Gyzis%20-%20Historia.jpg?width=1000",
-      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikolaos%20Gyzis%20-%20Historia.jpg?width=420",
-      "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%8E%86%E5%8F%B2",
-      "sourceUrl": "https://www.nasjonalmuseet.no",
-      "tags": [],
-      "wikiExtract": "历史是对过去的系统研究。作为一门学科，历史分析和解释证据，构建关于发生的事情的叙述并解释其发生的原因，主要关注人类历史。一些理论家将历史归类为社会科学，而另一些人则将其视为人文学科的一部分或认为它是一门混合学科。围绕历史的目的也存在类似的争论——例如，它的主要目的是理论性的（揭示真理），还是实践性的（从过去吸取教训）。在比较不同的意义上，“历史”一词不是单指学术领域，而是指过去本身或关于过去的个别文本。\n",
-      "wikiLang": "zh",
-      "id": "norway-national-Q309",
       "popularity": 0.723,
       "imageSource": "commons",
       "sourceLabel": "官网/维基共享资源"
@@ -8773,27 +8774,6 @@
       "sourceLabel": "官网/维基共享资源"
     },
     {
-      "museumId": "khm",
-      "qid": "Q59676195",
-      "title": "Saint Margaret",
-      "titleEn": "Saint Margaret",
-      "description": "painting by the workshop of Titian",
-      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Margarita%2C%20del%20taller%20de%20Tiziano%20(Museo%20del%20Prado).jpg?width=1000",
-      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Margarita%2C%20del%20taller%20de%20Tiziano%20(Museo%20del%20Prado).jpg?width=420",
-      "wikiUrl": null,
-      "sourceUrl": "https://www.khm.at/en/objectdb/search/?q=Saint%20Margaret%20(Rubens)",
-      "tags": [],
-      "highlightsTags": [
-        "畫作",
-        "油彩",
-        "画布"
-      ],
-      "id": "khm-Q59676195",
-      "popularity": 0.67,
-      "imageSource": "commons",
-      "sourceLabel": "官网/维基共享资源"
-    },
-    {
       "museumId": "norway-national",
       "qid": "Q1767705",
       "title": "The Eye",
@@ -8996,22 +8976,6 @@
       ],
       "id": "norway-national-Q19888721",
       "popularity": 0.651,
-      "imageSource": "commons",
-      "sourceLabel": "官网/维基共享资源"
-    },
-    {
-      "museumId": "khm",
-      "qid": "Q72700196",
-      "title": "Portrait of a man",
-      "titleEn": "Portrait of a man",
-      "description": "painting by Frans Pourbus the Elder",
-      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lille%20PdBA%20frans%20pourbus%20I%20portrait.JPG?width=1000",
-      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Lille%20PdBA%20frans%20pourbus%20I%20portrait.JPG?width=420",
-      "wikiUrl": null,
-      "sourceUrl": "https://www.khm.at/en/objectdb/search/?q=Portrait%20of%20a%20Man%20(D%C3%BCrer)",
-      "tags": [],
-      "id": "khm-Q72700196",
-      "popularity": 0.65,
       "imageSource": "commons",
       "sourceLabel": "官网/维基共享资源"
     },
