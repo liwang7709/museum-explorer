@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T11:02:31.860Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T11:17:29.372Z",
   "picks": [
-    "van-gogh-Q634122",
-    "norway-national-Q7752682",
-    "khm-Q1134250",
-    "uffizi-Q1638622",
-    "npm-taipei-Q28035921",
-    "norway-national-Q18891035",
-    "uffizi-Q948745",
-    "smithsonian-Q28796713",
-    "korea-national-Q132536866",
-    "hermitage-Q2269835",
-    "hermitage-Q5954149",
-    "aic-Q3228112",
-    "korea-national-Q16095663",
-    "national-gallery-london-Q26708368",
-    "vatican-Q619135",
-    "rijksmuseum-Q2881603"
+    "norway-national-Q101065",
+    "npm-taipei-Q63557795",
+    "prado-Q1195238",
+    "korea-national-Q12607411",
+    "met-Q776175",
+    "nmc-Q10925255",
+    "norway-national-Q1931228",
+    "vatican-Q500242",
+    "shanghai-museum-Q10933601",
+    "uffizi-Q2426058",
+    "npm-taipei-Q4184",
+    "korea-national-Q12583858",
+    "reina-sofia-Q3820656",
+    "norway-national-Q134963209",
+    "aic-Q83872",
+    "npm-taipei-Q11126402"
   ],
   "hotTerms": [
     {
-      "term": "失落的朋友",
-      "reason": "大英博物馆馆藏 · 综合热度TOP20 · 全球TOP5 · 约580万/年"
+      "term": "額爾金大理石",
+      "reason": "大英博物馆馆藏 · 综合热度TOP19 · 全球TOP5 · 约580万/年"
     },
     {
-      "term": "千里江山图",
-      "reason": "故宫博物院馆藏 · 综合热度TOP1 · 游客量世界第一 · 约1700万/年"
+      "term": "金瓯永固杯",
+      "reason": "故宫博物院馆藏 · 综合热度TOP6 · 游客量世界第一 · 约1700万/年"
     },
     {
-      "term": "五牛圖",
-      "reason": "故宫博物院馆藏 · 综合热度TOP2 · 游客量世界第一 · 约1700万/年"
+      "term": "米洛的维纳斯",
+      "reason": "卢浮宫馆藏 · 综合热度TOP22 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "The Gulf Stream",
-      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP15 · 全球TOP3 · 约540万/年"
+      "term": "步辇图",
+      "reason": "故宫博物院馆藏 · 综合热度TOP4 · 游客量世界第一 · 约1700万/年"
     },
     {
-      "term": "《天使报喜三联画》（梅罗德圣坛饰）",
-      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP18 · 全球TOP3 · 约540万/年"
+      "term": "清明上河圖",
+      "reason": "故宫博物院馆藏 · 综合热度TOP3 · 游客量世界第一 · 约1700万/年"
     }
   ],
   "hotMuseumIds": [
