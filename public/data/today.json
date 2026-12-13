@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T11:17:29.372Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T09:14:27.075Z",
   "picks": [
-    "norway-national-Q101065",
-    "npm-taipei-Q63557795",
-    "prado-Q1195238",
-    "korea-national-Q12607411",
-    "met-Q776175",
-    "nmc-Q10925255",
-    "norway-national-Q1931228",
-    "vatican-Q500242",
-    "shanghai-museum-Q10933601",
-    "uffizi-Q2426058",
-    "npm-taipei-Q4184",
-    "korea-national-Q12583858",
-    "reina-sofia-Q3820656",
-    "norway-national-Q134963209",
-    "aic-Q83872",
-    "npm-taipei-Q11126402"
+    "prado-Q1133420",
+    "prado-Q6553555",
+    "palace-beijing-Q112971367",
+    "british-museum-Q2040958",
+    "hermitage-Q28060765",
+    "norway-national-Q18753113",
+    "norway-national-Q4289290",
+    "korea-national-Q482772",
+    "prado-Q27781257",
+    "tokyo-national-Q123090258",
+    "palace-beijing-Q4997694",
+    "npm-taipei-Q7194972",
+    "khm-Q3976754",
+    "tokyo-national-Q107045004",
+    "vatican-Q12875810",
+    "vatican-Q20539144"
   ],
   "hotTerms": [
     {
-      "term": "額爾金大理石",
-      "reason": "大英博物馆馆藏 · 综合热度TOP19 · 全球TOP5 · 约580万/年"
+      "term": "蒙娜丽莎",
+      "reason": "卢浮宫馆藏 · 综合热度TOP21 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "金瓯永固杯",
-      "reason": "故宫博物院馆藏 · 综合热度TOP6 · 游客量世界第一 · 约1700万/年"
+      "term": "The Lacemaker",
+      "reason": "卢浮宫馆藏 · 综合热度TOP27 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "米洛的维纳斯",
-      "reason": "卢浮宫馆藏 · 综合热度TOP22 · 全球参观量第一 · 约890万/年"
+      "term": "梅杜薩之筏",
+      "reason": "卢浮宫馆藏 · 综合热度TOP23 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "步辇图",
-      "reason": "故宫博物院馆藏 · 综合热度TOP4 · 游客量世界第一 · 约1700万/年"
+      "term": "洛神賦圖",
+      "reason": "故宫博物院馆藏 · 综合热度TOP5 · 游客量世界第一 · 约1700万/年"
     },
     {
-      "term": "清明上河圖",
-      "reason": "故宫博物院馆藏 · 综合热度TOP3 · 游客量世界第一 · 约1700万/年"
+      "term": "后母戊鼎",
+      "reason": "中国国家博物馆馆藏 · 综合热度TOP9 · 全球参观量前列 · 约670万/年"
     }
   ],
   "hotMuseumIds": [

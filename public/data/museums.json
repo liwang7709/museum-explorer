@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:17:29.372Z",
+  "generatedAt": "2026-12-13T09:14:27.075Z",
   "countries": [
     "中国",
     "中国台湾",
@@ -484,7 +484,7 @@
       "heat": 0.72,
       "heatLabel": "日本最古老博物馆",
       "blurb": "曜变天目、松林图屏风、埴轮武人——日本国宝殿堂。",
-      "count": 38
+      "count": 39
     },
     {
       "id": "korea-national",
@@ -499,7 +499,7 @@
       "heat": 0.69,
       "heatLabel": "亚洲参观人数前列",
       "blurb": "金铜半跏思惟像、新罗金冠、青瓷精品。",
-      "count": 37
+      "count": 36
     },
     {
       "id": "norway-national",
