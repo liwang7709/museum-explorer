@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T15:34:51.218Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T01:55:30.561Z",
   "picks": [
-    "reina-sofia-Q123328536",
-    "norway-national-Q3955717",
-    "prado-Q1091086",
-    "norway-national-Q18891035",
-    "aic-Q1189907",
-    "british-museum-Q454667",
-    "musee-rodin-Q2770535",
-    "uffizi-Q1473546",
-    "norway-national-Q19888721",
-    "shanghai-museum-Q10933601",
-    "vatican-Q2551806",
-    "khm-Q3937443",
-    "prado-Q19911452",
-    "tokyo-national-Q107425",
-    "tokyo-national-Q53752209",
-    "rijksmuseum-Q586035"
+    "prado-Q117075431",
+    "smithsonian-Q939784",
+    "vatican-Q1213160",
+    "national-gallery-london-Q1206860",
+    "met-Q19911684",
+    "khm-Q95562",
+    "van-gogh-Q26220165",
+    "reina-sofia-Q167536",
+    "british-museum-Q48584",
+    "uffizi-Q2551625",
+    "met-Q509806",
+    "norway-national-Q18753113",
+    "louvre-Q29530",
+    "tokyo-national-Q3131044",
+    "norway-national-Q6545811",
+    "khm-Q21676074"
   ],
   "hotTerms": [
     {
-      "term": "The Gulf Stream",
-      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP15 · 全球TOP3 · 约540万/年"
+      "term": "拉奥孔与儿子们",
+      "reason": "梵蒂冈博物馆馆藏 · 综合热度TOP30 · 全球TOP2 · 约680万/年"
     },
     {
-      "term": "洛神賦圖",
-      "reason": "故宫博物院馆藏 · 综合热度TOP5 · 游客量世界第一 · 约1700万/年"
-    },
-    {
-      "term": "《天使报喜三联画》（梅罗德圣坛饰）",
-      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP18 · 全球TOP3 · 约540万/年"
+      "term": "苏格拉底之死",
+      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP14 · 全球TOP3 · 约540万/年"
     },
     {
       "term": "后母戊鼎",
       "reason": "中国国家博物馆馆藏 · 综合热度TOP9 · 全球参观量前列 · 约670万/年"
     },
     {
-      "term": "大宫女",
-      "reason": "卢浮宫馆藏 · 综合热度TOP25 · 全球参观量第一 · 约890万/年"
+      "term": "步辇图",
+      "reason": "故宫博物院馆藏 · 综合热度TOP4 · 游客量世界第一 · 约1700万/年"
+    },
+    {
+      "term": "The Gulf Stream",
+      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP15 · 全球TOP3 · 约540万/年"
     }
   ],
   "hotMuseumIds": [
