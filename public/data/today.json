@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T00:31:27.942Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T02:49:27.404Z",
   "picks": [
-    "uffizi-Q1059211",
-    "tokyo-national-Q11400027",
-    "smithsonian-Q939784",
-    "npm-taipei-Q20786155",
-    "prado-Q5916308",
-    "van-gogh-Q19363211",
-    "palace-beijing-Q10881982",
-    "npm-taipei-Q15944320",
-    "palace-beijing-Q60994250",
-    "npm-taipei-Q134225183",
-    "met-Q1752990",
-    "palace-beijing-Q7618932",
-    "npm-taipei-Q134119393",
-    "aic-Q83872",
-    "uffizi-Q2344505",
-    "korea-national-Q4543149"
+    "smithsonian-Q640037",
+    "tokyo-national-Q21674031",
+    "uffizi-Q2610729",
+    "khm-Q500985",
+    "norway-national-Q170516",
+    "tokyo-national-Q16255298",
+    "tate-Q1800888",
+    "khm-Q26508351",
+    "shanghai-museum-Q10933601",
+    "hermitage-Q27033397",
+    "hermitage-Q742801",
+    "rijksmuseum-Q735061",
+    "smithsonian-Q688605",
+    "nmc-Q15916899",
+    "louvre-Q1193312",
+    "tokyo-national-Q1068772"
   ],
   "hotTerms": [
     {
-      "term": "四羊方尊",
-      "reason": "中国国家博物馆馆藏 · 综合热度TOP10 · 全球参观量前列 · 约670万/年"
-    },
-    {
-      "term": "击鼓说唱俑",
-      "reason": "中国国家博物馆馆藏 · 综合热度TOP8 · 全球参观量前列 · 约670万/年"
+      "term": "五牛圖",
+      "reason": "故宫博物院馆藏 · 综合热度TOP2 · 游客量世界第一 · 约1700万/年"
     },
     {
       "term": "迦拿的婚礼",
       "reason": "卢浮宫馆藏 · 综合热度TOP29 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "五牛圖",
-      "reason": "故宫博物院馆藏 · 综合热度TOP2 · 游客量世界第一 · 约1700万/年"
+      "term": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP16 · 全球TOP3 · 约540万/年"
     },
     {
-      "term": "《天使报喜三联画》（梅罗德圣坛饰）",
-      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP18 · 全球TOP3 · 约540万/年"
+      "term": "米洛的维纳斯",
+      "reason": "卢浮宫馆藏 · 综合热度TOP22 · 全球参观量第一 · 约890万/年"
+    },
+    {
+      "term": "彩绘鹳鱼石斧图陶缸",
+      "reason": "中国国家博物馆馆藏 · 综合热度TOP13 · 全球参观量前列 · 约670万/年"
     }
   ],
   "hotMuseumIds": [
