@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:33:25.948Z",
+  "generatedAt": "2026-12-24T01:37:33.787Z",
   "total": 405,
   "note": "文物数据来源：各馆官网开放数据（MET/AIC/Cleveland/故宫数字文物库）+ 维基共享资源（附官网链接）。",
   "artifacts": [
@@ -348,6 +348,33 @@
     },
     {
       "museumId": "met",
+      "qid": "Q2664039",
+      "title": "X夫人（皮埃尔·戈特罗夫人）",
+      "titleEn": "Madame X (Virginie Amélie Avegno Gautreau)",
+      "description": "portrait painting by John Singer Sargent — John Singer Sargent  ·  Date: 1883–84  ·  Medium: Oil on canvas  ·  Culture: American  ·  Department: The American Wing",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-29006-001.jpg",
+      "imageThumb": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-29006-001.jpg",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/X%E5%A4%AB%E4%BA%BA%E8%82%96%E5%83%8F",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search?q=Madame%20X%20(Sargent)",
+      "tags": [
+        "MET"
+      ],
+      "highlightsTags": [
+        "畫作",
+        "學院藝術",
+        "油彩",
+        "画布"
+      ],
+      "wikiExtract": "《X夫人肖像》 是美國藝術家約翰·辛格·薩金特於1884年創作的肖像畫，描繪的是年輕的社交名媛維吉妮·阿梅莉·阿韋尼奧·高特羅，一位年轻的社交名媛。她出生于美国，四岁时失去父亲，随母亲和姐姐来到法国，年轻时嫁给了富有的法国银行家兼船东皮埃尔·高特罗。她在巴黎社交圈以美貌而闻名。\n",
+      "wikiLang": "zh",
+      "detailUrl": "https://www.metmuseum.org/art/collection/search/12127",
+      "id": "met-Q2664039",
+      "popularity": 1,
+      "imageSource": "official",
+      "sourceLabel": "官网开放数据"
+    },
+    {
+      "museumId": "met",
       "qid": "Q19911684",
       "title": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
       "titleEn": "Self-Portrait with a Straw Hat",
@@ -373,34 +400,6 @@
     },
     {
       "museumId": "met",
-      "qid": "Q2664039",
-      "title": "X夫人（皮埃尔·戈特罗夫人）",
-      "titleEn": "Madame X (Virginie Amélie Avegno Gautreau)",
-      "description": "portrait painting by John Singer Sargent — John Singer Sargent  ·  Date: 1883–84  ·  Medium: Oil on canvas  ·  Culture: American  ·  Department: The American Wing",
-      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-29006-001.jpg",
-      "imageThumb": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-29006-001.jpg",
-      "wikiUrl": "https://zh.wikipedia.org/wiki/X%E5%A4%AB%E4%BA%BA%E8%82%96%E5%83%8F",
-      "sourceUrl": "https://www.metmuseum.org/art/collection/search?q=Madame%20X%20(Sargent)",
-      "tags": [
-        "MET"
-      ],
-      "highlightsTags": [
-        "畫作",
-        "學院藝術",
-        "油彩",
-        "画布",
-        "约翰·辛格·沙金"
-      ],
-      "wikiExtract": "《X夫人肖像》 是美國藝術家約翰·辛格·薩金特於1884年創作的肖像畫，描繪的是年輕的社交名媛維吉妮·阿梅莉·阿韋尼奧·高特羅，一位年轻的社交名媛。她出生于美国，四岁时失去父亲，随母亲和姐姐来到法国，年轻时嫁给了富有的法国银行家兼船东皮埃尔·高特罗。她在巴黎社交圈以美貌而闻名。\n",
-      "wikiLang": "zh",
-      "detailUrl": "https://www.metmuseum.org/art/collection/search/12127",
-      "id": "met-Q2664039",
-      "popularity": 1,
-      "imageSource": "official",
-      "sourceLabel": "官网开放数据"
-    },
-    {
-      "museumId": "met",
       "qid": "Q285392",
       "title": "《天使报喜三联画》（梅罗德圣坛饰）",
       "titleEn": "Mérode Altarpiece",
@@ -414,11 +413,11 @@
       ],
       "highlightsTags": [
         "三聯畫",
-        "單幅祭壇畫",
         "祭壇畫",
         "畫作",
         "早期尼德蘭繪畫",
-        "oak panel"
+        "oak panel",
+        "油彩"
       ],
       "wikiExtract": "The Mérode Altarpiece is an oil on oak panel triptych, now in The Cloisters in New York. It is unsigned and undated, but attributed to Early Netherlandish painter Robert Campin and an assistant. The three panels represent, from left to right, the donors kneeling in prayer in a garden, the moment of the Annunciation to Mary, which is set in a contemporary, domestic setting, and Saint Joseph, a carpenter with the tools",
       "wikiLang": "en",
@@ -1009,8 +1008,7 @@
         "Flyer",
         "平纹细布",
         "spruce",
-        "钢",
-        "鑄鐵"
+        "钢"
       ],
       "id": "smithsonian-Q688605",
       "popularity": 0.994,
@@ -1132,8 +1130,6 @@
         "画布",
         "欧仁·德拉克罗瓦"
       ],
-      "wikiExtract": "《自由引導人民》，或譯稱《自由領導人民》，是法国浪漫主義畫家歐仁·德拉克洛瓦為紀念1830年法國七月革命而創作的作品。此画最早在1831年的巴黎沙龙上展出，而后被巴黎羅浮宫收藏至今。\n",
-      "wikiLang": "zh",
       "id": "louvre-Q29530",
       "popularity": 0.99,
       "imageSource": "commons",
@@ -1543,7 +1539,6 @@
         "MET"
       ],
       "highlightsTags": [
-        "埃及神廟",
         "period room"
       ],
       "detailUrl": "https://www.metmuseum.org/art/collection/search/547802",
@@ -1569,7 +1564,7 @@
         "遺物",
         "鐵",
         "青铜",
-        "锡"
+        "金"
       ],
       "wikiExtract": "The Sutton Hoo helmet is a decorated Anglo-Saxon helmet found during a 1939 excavation of the Sutton Hoo ship-burial. It was thought to be buried around the years c. 620–625 AD and is widely associated with an Anglo-Saxon leader, King Rædwald of East Anglia; its elaborate decoration may have given it a secondary function akin to a crown. The helmet was both a functional piece of armour and a decorative piece of metal",
       "wikiLang": "en",
@@ -2076,9 +2071,7 @@
       "tags": [],
       "highlightsTags": [
         "period room",
-        "裝置藝術作品",
-        "詹姆斯·惠斯勒",
-        "托馬斯·傑基爾"
+        "裝置藝術作品"
       ],
       "wikiExtract": "《蓝色与金色的和谐：孔雀厅》 是詹姆斯·惠斯勒於1876-1877年所创作的两幅帆布油画，采用油画颜料和镀金叶饰。原为英国船王、惠斯勒的主要赞助人弗雷德里克·雷兰 的伦敦住宅设计的餐厅装饰。房间尺寸：高13英尺11又5⁄8英寸，宽33英尺2英寸，深19英尺9又1⁄2英寸 现藏于華盛頓哥倫比亞特區弗瑞爾藝廊。\n",
       "wikiLang": "zh",
@@ -2170,6 +2163,11 @@
       "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%A7%82%E6%99%AF%E6%AE%BF%E7%9A%84%E9%98%BF%E6%B3%A2%E7%BD%97",
       "sourceUrl": "https://www.museivaticani.va",
       "tags": [],
+      "highlightsTags": [
+        "塑像",
+        "Greek late classical period",
+        "大理岩"
+      ],
       "id": "vatican-Q619135",
       "popularity": 0.9510000000000001,
       "imageSource": "commons",
@@ -2419,10 +2417,8 @@
       "tags": [],
       "highlightsTags": [
         "畫作",
-        "新造形主义",
         "油彩",
-        "画布",
-        "皮特·蒙德里安"
+        "画布"
       ],
       "wikiExtract": "百老匯爵士樂 是畫家皮特·蒙德里安的最後畫作，完成於1943年，就在他在1940年搬到紐約後不久。\n",
       "wikiLang": "zh",
@@ -2680,8 +2676,7 @@
         "电影纪念品收藏",
         "fictional slipper",
         "costume component",
-        "虚构的魔法物品",
-        "阿德里安"
+        "虚构的魔法物品"
       ],
       "id": "smithsonian-Q843007",
       "popularity": 0.933,
@@ -2839,9 +2834,7 @@
       "highlightsTags": [
         "畫作",
         "美國場景繪製藝術",
-        "油彩",
-        "beaverboard",
-        "格兰特·伍德"
+        "油彩"
       ],
       "wikiExtract": "《美国哥特式》，又译作《美式哥特》，是美国画家格兰特·伍德于1930年创作的一幅油彩画，现藏于芝加哥艺术学院。这幅画作是最为知名的美国画面和文化符号之一，也是在美国流行文化和艺术史中最常被影射的美术作品之一。\n",
       "wikiLang": "zh",
@@ -3269,8 +3262,7 @@
         "畫作",
         "浪漫主义",
         "油彩",
-        "画布",
-        "约瑟夫·马洛德·威廉·透纳"
+        "画布"
       ],
       "wikiExtract": "《勇莽號戰艦被拖往最後泊位拆解，1838年》 是英國藝術家威廉·透纳於1838年創作的一幅油畫，並於1839年在皇家艺术学院展出。\n",
       "wikiLang": "zh",
@@ -3496,8 +3488,7 @@
         "畫作",
         "早期尼德蘭繪畫",
         "油彩",
-        "oak panel",
-        "揚·范·艾克"
+        "oak panel"
       ],
       "wikiExtract": "《阿诺菲尼的婚礼》，又名《阿尔诺非尼夫妇》又名《阿诺菲尼的肖像》，由荷兰画家扬·范·艾克画于1434年。该画收藏于英國國家美術館。\n",
       "wikiLang": "zh",
@@ -5142,10 +5133,6 @@
       "wikiUrl": null,
       "sourceUrl": "https://colbase.nich.go.jp/collection/?q=Sh%C5%8Dtoku%20Taishi%20eden",
       "tags": [],
-      "highlightsTags": [
-        "绘画类型",
-        "art genre by theme"
-      ],
       "id": "tokyo-national-Q122747179",
       "popularity": 0.819,
       "imageSource": "commons",
@@ -6005,6 +5992,27 @@
       "sourceLabel": "官网/维基共享资源"
     },
     {
+      "museumId": "hermitage",
+      "qid": "Q28060765",
+      "title": "The Smoker",
+      "titleEn": "The Smoker",
+      "description": "painting by follower of J.H. Steen",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Havicksz%20Steen%20(Nachfolger)%20(1626-1679)%20-%20Der%20Raucher%20-%201325%20-%20F%C3%BChrermuseum.jpg?width=1000",
+      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Havicksz%20Steen%20(Nachfolger)%20(1626-1679)%20-%20Der%20Raucher%20-%201325%20-%20F%C3%BChrermuseum.jpg?width=420",
+      "wikiUrl": null,
+      "sourceUrl": "https://www.hermitagemuseum.org",
+      "tags": [],
+      "highlightsTags": [
+        "畫作",
+        "油彩",
+        "画布"
+      ],
+      "id": "hermitage-Q28060765",
+      "popularity": 0.79,
+      "imageSource": "commons",
+      "sourceLabel": "官网/维基共享资源"
+    },
+    {
       "museumId": "prado",
       "qid": "Q2537138",
       "title": "陽傘",
@@ -6578,9 +6586,7 @@
       "tags": [],
       "highlightsTags": [
         "艺术种类",
-        "專業領域",
-        "研究领域",
-        "學科"
+        "專業領域"
       ],
       "wikiExtract": "音樂，廣義而言，就是指任何以聲音組成的藝術。英文Music一詞源於古希臘語的μουσική（mousike），意即缪斯（muse）女神的藝術。而中文的音樂二字，東漢許慎《說文解字》解釋為「音，聲也。生於心，有節於外，謂之音。」認為音樂和聲音的區別，在於音樂需要透過人心去想像和創造。\n",
       "wikiLang": "zh",
@@ -7003,25 +7009,6 @@
       "sourceLabel": "官网/维基共享资源"
     },
     {
-      "museumId": "norway-national",
-      "qid": "Q7772973",
-      "title": "The Voice",
-      "titleEn": "The Voice",
-      "description": "Russell Watson album",
-      "imageUrl": null,
-      "imageThumb": null,
-      "wikiUrl": "https://en.wikipedia.org/wiki/The_Voice_(Russell_Watson_album)",
-      "sourceUrl": "https://www.nasjonalmuseet.no",
-      "tags": [],
-      "highlightsTags": [
-        "音樂專輯"
-      ],
-      "id": "norway-national-Q7772973",
-      "popularity": 0.741,
-      "imageSource": "commons",
-      "sourceLabel": "官网/维基共享资源"
-    },
-    {
       "museumId": "korea-national",
       "qid": "Q16095663",
       "title": "청자 참외모양 병",
@@ -7355,6 +7342,12 @@
       "wikiUrl": "https://en.wikipedia.org/wiki/The_Funeral_(painting)",
       "sourceUrl": "https://www.nasjonalmuseet.no",
       "tags": [],
+      "highlightsTags": [
+        "畫作",
+        "油彩",
+        "画布",
+        "愛德華·馬奈"
+      ],
       "id": "norway-national-Q2494850",
       "popularity": 0.729,
       "imageSource": "commons",
@@ -7559,22 +7552,6 @@
       "sourceLabel": "官网/维基共享资源"
     },
     {
-      "museumId": "tokyo-national",
-      "qid": "Q28803631",
-      "title": "Fugen Bosatsu",
-      "titleEn": "Fugen Bosatsu",
-      "description": "painting by anonymous painter",
-      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fugen%20Bosatsu(Samantabhadra)%20-%20Google%20Art%20Project.jpg?width=1000",
-      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Fugen%20Bosatsu(Samantabhadra)%20-%20Google%20Art%20Project.jpg?width=420",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Fugen_Bosatsu_Riding_on_a_Elephant",
-      "sourceUrl": "https://colbase.nich.go.jp/collection/?q=Fugen%20Bosatsu%20statue",
-      "tags": [],
-      "id": "tokyo-national-Q28803631",
-      "popularity": 0.724,
-      "imageSource": "commons",
-      "sourceLabel": "官网/维基共享资源"
-    },
-    {
       "museumId": "norway-national",
       "qid": "Q2267579",
       "title": "The Sick Child",
@@ -7697,17 +7674,24 @@
     },
     {
       "museumId": "khm",
-      "qid": "Q2",
-      "title": "地球",
-      "titleEn": "Earth",
-      "description": "太陽系中距離太陽第三近的行星",
-      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Blue%20Marble%20(5052124705).jpg?width=1000",
-      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Blue%20Marble%20(5052124705).jpg?width=420",
-      "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
-      "sourceUrl": "https://www.khm.at/en/objectdb/search/?q=Earth%20(Arcimboldo)",
+      "qid": "Q16930210",
+      "title": "蘇撒拿傳",
+      "titleEn": "Susanna and the Elders",
+      "description": "episode in the Additions to Daniel",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Papyrus%20967.jpg?width=1000",
+      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Papyrus%20967.jpg?width=420",
+      "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%92%92%E6%8B%BF%E5%82%B3",
+      "sourceUrl": "https://www.khm.at/en/objectdb/search/?q=Susanna%20and%20the%20Elders%20(Tintoretto)",
       "tags": [],
-      "id": "khm-Q2",
-      "popularity": 0.718,
+      "highlightsTags": [
+        "chapter of the Bible",
+        "藝術主題",
+        "聖經中記載的故事"
+      ],
+      "wikiExtract": "《蘇撒拿傳》 又譯作《蘇撒納傳》，是天主教和東正教接受的次經，而新教和猶太教則不接受此書卷作正經。此書無法肯定由希伯來文或希臘文寫成。作者據推測為主前第二或第一世紀人物；除此以外其生平一概不得而知。在希臘文舊約《七十士譯本》 中，此書列於《但以理書》之前，在拉丁譯本卻列於《但以理書》之後。 \n",
+      "wikiLang": "zh",
+      "id": "khm-Q16930210",
+      "popularity": 0.72,
       "imageSource": "commons",
       "sourceLabel": "官网/维基共享资源"
     },
@@ -7833,9 +7817,6 @@
       "wikiUrl": null,
       "sourceUrl": "https://www.nasjonalmuseet.no",
       "tags": [],
-      "highlightsTags": [
-        "电视节目分集"
-      ],
       "id": "norway-national-Q59190739",
       "popularity": 0.714,
       "imageSource": "commons",
@@ -8124,6 +8105,27 @@
     },
     {
       "museumId": "korea-national",
+      "qid": "Q65248711",
+      "title": "Wooden seated Amitabha Buddha (Busan Metropolitan City Tangible Cultural Property No. 161)",
+      "titleEn": "Wooden seated Amitabha Buddha (Busan Metropolitan City Tangible Cultural Property No. 161)",
+      "description": "",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%EB%A6%BD%EB%B0%95%EB%AC%BC%EA%B4%80%20%EC%86%8C%EC%9E%A5%20%EB%AA%A9%EC%A1%B0%EC%95%84%EB%AF%B8%ED%83%80%EC%97%AC%EB%9E%98%EC%A2%8C%EC%83%81%2001.jpg?width=1000",
+      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%EB%A6%BD%EB%B0%95%EB%AC%BC%EA%B4%80%20%EC%86%8C%EC%9E%A5%20%EB%AA%A9%EC%A1%B0%EC%95%84%EB%AF%B8%ED%83%80%EC%97%AC%EB%9E%98%EC%A2%8C%EC%83%81%2001.jpg?width=420",
+      "wikiUrl": null,
+      "sourceUrl": "https://www.museum.go.kr",
+      "tags": [],
+      "highlightsTags": [
+        "文化遺產",
+        "塑像",
+        "木材"
+      ],
+      "id": "korea-national-Q65248711",
+      "popularity": 0.701,
+      "imageSource": "commons",
+      "sourceLabel": "官网/维基共享资源"
+    },
+    {
+      "museumId": "korea-national",
       "qid": "Q12615728",
       "title": "仁王霁色图",
       "titleEn": "Inwang jesaekdo",
@@ -8143,27 +8145,6 @@
       "wikiLang": "en",
       "id": "korea-national-Q12615728",
       "popularity": 0.701,
-      "imageSource": "commons",
-      "sourceLabel": "官网/维基共享资源"
-    },
-    {
-      "museumId": "norway-national",
-      "qid": "Q509003",
-      "title": "橋",
-      "titleEn": "The Bridge",
-      "description": "1959 film directed by Bernhard Wicki",
-      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Bruecke%201959.jpg?width=1000",
-      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Bruecke%201959.jpg?width=420",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Die_Br%C3%BCcke_(film)",
-      "sourceUrl": "https://www.nasjonalmuseet.no",
-      "tags": [],
-      "highlightsTags": [
-        "電影"
-      ],
-      "wikiExtract": "Die Brücke is a 1959 West German anti-war film directed by Austrian filmmaker Bernhard Wicki. It is based on the 1958 novel of the same name by journalist and writer Gregor Dorfmeister. The story was based on an actual event, upon the personal report of a surviving veteran who in his own youth experienced a similar situation in World War II.",
-      "wikiLang": "en",
-      "id": "norway-national-Q509003",
-      "popularity": 0.6980000000000001,
       "imageSource": "commons",
       "sourceLabel": "官网/维基共享资源"
     },
@@ -8224,9 +8205,6 @@
       "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%A4%8F%E5%AD%A3",
       "sourceUrl": "https://www.khm.at/en/objectdb/search/?q=Summer%20(Arcimboldo)",
       "tags": [],
-      "highlightsTags": [
-        "周期事件"
-      ],
       "wikiExtract": "夏季是一年四季的第二季，也是一年中最炎热的季节，同时也是一年中太阳高度最高、白昼最长的季节。北半球的夏季依公曆通常被認為在6、7、8月，但實際則隨地區而不同。夏季是许多农作物旺盛生长的季节，充足的光照和适宜的温度给植物提供了所需的条件。此外，由於夏季時全球大部份中小學學生都放暑假，因此也是相當旺盛的學生旅遊季節。以北半球為例，除了赤道一帶其他地方都有夏季：曼谷夏季約八個月、北極夏季約五個月（另外七個月為冬季）。\n",
       "wikiLang": "zh",
       "id": "khm-Q1313",
@@ -8898,6 +8876,29 @@
       "wikiExtract": "The Fight Between Carnival and Lent is an oil-on-panel painting executed by the Dutch and Flemish Renaissance painter Pieter Bruegel the Elder in 1559. It is a panorama of contemporary life in the Southern Netherlands. While the painting contains nearly 200 characters, it is unified under the theme of the transition from Shrove Tuesday to Lent, the period forty days before Easter.",
       "wikiLang": "en",
       "id": "khm-Q689236",
+      "popularity": 0.656,
+      "imageSource": "commons",
+      "sourceLabel": "官网/维基共享资源"
+    },
+    {
+      "museumId": "khm",
+      "qid": "Q2629715",
+      "title": "男子肖像",
+      "titleEn": "Portrait of a Man",
+      "description": "painting by Raphael",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20Portrait%20of%20a%20man%20cat14.jpg?width=1000",
+      "imageThumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20Portrait%20of%20a%20man%20cat14.jpg?width=420",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Portrait_of_a_Man_(Raphael)",
+      "sourceUrl": "https://www.khm.at/en/objectdb/search/?q=Portrait%20of%20a%20Man%20(D%C3%BCrer)",
+      "tags": [],
+      "highlightsTags": [
+        "畫作",
+        "文藝復興全盛期",
+        "油彩",
+        "画板",
+        "拉斐尔·圣齐奥"
+      ],
+      "id": "khm-Q2629715",
       "popularity": 0.656,
       "imageSource": "commons",
       "sourceLabel": "官网/维基共享资源"

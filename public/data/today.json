@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T01:33:25.948Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T01:37:33.787Z",
   "picks": [
-    "tokyo-national-Q91239334",
-    "cleveland-Q18003128",
-    "npm-taipei-Q19937982",
-    "uffizi-Q2610729",
-    "national-gallery-london-Q220859",
-    "prado-Q6553555",
-    "norway-national-Q28802071",
-    "vatican-Q3922606",
-    "palace-beijing-Q4997694",
-    "palace-beijing-Q10881982",
-    "khm-Q21676074",
-    "khm-Q533619",
-    "norway-national-Q76338237",
-    "uffizi-Q80513",
-    "npm-taipei-Q4184",
-    "aic-Q1044742"
+    "nmc-Q132501199",
+    "tokyo-national-Q2904124",
+    "vatican-Q56043195",
+    "korea-national-Q65248711",
+    "van-gogh-Q19835866",
+    "prado-Q984058",
+    "palace-beijing-Q112971367",
+    "norway-national-Q4150068",
+    "louvre-Q3080509",
+    "hermitage-Q11815451",
+    "rijksmuseum-Q219831",
+    "prado-Q152867",
+    "vam-Q1320874",
+    "korea-national-Q102962760",
+    "vatican-Q16933120",
+    "khm-Q704757"
   ],
   "hotTerms": [
     {
-      "term": "大盂鼎",
-      "reason": "中国国家博物馆馆藏 · 综合热度TOP12 · 全球参观量前列 · 约670万/年"
+      "term": "人面鱼纹彩陶盆",
+      "reason": "中国国家博物馆馆藏 · 综合热度TOP11 · 全球参观量前列 · 约670万/年"
     },
     {
-      "term": "步辇图",
-      "reason": "故宫博物院馆藏 · 综合热度TOP4 · 游客量世界第一 · 约1700万/年"
+      "term": "梅杜薩之筏",
+      "reason": "卢浮宫馆藏 · 综合热度TOP23 · 全球参观量第一 · 约890万/年"
     },
     {
-      "term": "石鼓 (先秦)",
-      "reason": "故宫博物院馆藏 · 综合热度TOP7 · 游客量世界第一 · 约1700万/年"
+      "term": "后母戊鼎",
+      "reason": "中国国家博物馆馆藏 · 综合热度TOP9 · 全球参观量前列 · 约670万/年"
     },
     {
-      "term": "洛神賦圖",
-      "reason": "故宫博物院馆藏 · 综合热度TOP5 · 游客量世界第一 · 约1700万/年"
+      "term": "五牛圖",
+      "reason": "故宫博物院馆藏 · 综合热度TOP2 · 游客量世界第一 · 约1700万/年"
     },
     {
-      "term": "苏格拉底之死",
-      "reason": "大都会艺术博物馆馆藏 · 综合热度TOP14 · 全球TOP3 · 约540万/年"
+      "term": "The Lacemaker",
+      "reason": "卢浮宫馆藏 · 综合热度TOP27 · 全球参观量第一 · 约890万/年"
     }
   ],
   "hotMuseumIds": [
